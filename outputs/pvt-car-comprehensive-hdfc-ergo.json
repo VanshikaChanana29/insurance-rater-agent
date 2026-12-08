@@ -1,0 +1,485 @@
+{
+  "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+  "model": "gemini-2.5-flash",
+  "status": "resolved",
+  "facts": {
+    "insurer": {
+      "value": "HDFC ERGO General Insurance Company Limited",
+      "page": 1,
+      "evidence": "HDFC ERGO General Insurance Company Limited",
+      "confidence": "high"
+    },
+    "previousInsurer": {
+      "value": "TATA AIG GENERAL INSURANCE CO.LTD.",
+      "page": 1,
+      "evidence": "TATA AIG GENERAL INSURANCE CO.LTD.",
+      "confidence": "high"
+    },
+    "businessTypeStated": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "policyType": {
+      "value": "comprehensive",
+      "page": 2,
+      "evidence": "PRIVATE CAR COMPREHENSIVE POLICY",
+      "confidence": "high"
+    },
+    "make": {
+      "value": "MAHINDRA",
+      "page": 1,
+      "evidence": "MAHINDRA",
+      "confidence": "high"
+    },
+    "model": {
+      "value": "BOLERO",
+      "page": 1,
+      "evidence": "BOLERO NEO-N10 (R)",
+      "confidence": "high"
+    },
+    "variant": {
+      "value": "NEO-N10 (R)",
+      "page": 1,
+      "evidence": "BOLERO NEO-N10 (R)",
+      "confidence": "high"
+    },
+    "fuel": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "registrationNumber": {
+      "value": "HR-26-FB-8239",
+      "page": 1,
+      "evidence": "HR-26-FB-8239",
+      "confidence": "high"
+    },
+    "rtoLocation": {
+      "value": "GURGAON",
+      "page": 1,
+      "evidence": "GURGAON",
+      "confidence": "high"
+    },
+    "rtoState": {
+      "value": "HARYANA",
+      "page": 1,
+      "evidence": "HARYANA - 122002",
+      "confidence": "high"
+    },
+    "cc": {
+      "value": 1493,
+      "page": 1,
+      "evidence": "1493",
+      "confidence": "high"
+    },
+    "manufactureYear": {
+      "value": 2023,
+      "page": 1,
+      "evidence": "2023",
+      "confidence": "high"
+    },
+    "registrationDate": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "policyStartDate": {
+      "value": "2026-03-29",
+      "page": 1,
+      "evidence": "From 29/03/2026 00:01 hrs",
+      "confidence": "high"
+    },
+    "policyEndDate": {
+      "value": "2027-03-28",
+      "page": 1,
+      "evidence": "To 28 Mar, 2027 23:59",
+      "confidence": "high"
+    },
+    "previousPolicyEndDate": {
+      "value": "2026-03-28",
+      "page": 1,
+      "evidence": "29/03/2025 to 28/03/2026",
+      "confidence": "high"
+    },
+    "ncbPercent": {
+      "value": 35,
+      "page": 1,
+      "evidence": "Less: No Claim Bonus (35%)",
+      "confidence": "high"
+    },
+    "odPremium": {
+      "value": 8053,
+      "page": 1,
+      "evidence": "Net Own Damage Premium (a) 8053",
+      "confidence": "high"
+    },
+    "tpPremium": {
+      "value": 3816,
+      "page": 1,
+      "evidence": "Net Liability Premium (b) 3816",
+      "confidence": "high"
+    },
+    "netPremium": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "totalPremium": {
+      "value": 14005,
+      "page": 1,
+      "evidence": "Total Premium 14005",
+      "confidence": "high"
+    },
+    "addOns": {
+      "value": [
+        "Zero Depreciation",
+        "Engine and Gear box Protection",
+        "Cost of Consumables",
+        "Return to Invoice - A Purchase Invoice Value",
+        "Emergency Assistance Wider",
+        "Loss of Personal Belonging",
+        "Enhanced Roadside Assistance Cover"
+      ],
+      "page": 1,
+      "evidence": "Zero Depreciation (IRDAN125A0021V01201415)\nEngine and Gear box Protection (IRDAN125A0004V01201213)\nCost of Consumables (IRDAN125A0003V01201213)\nReturn to Invoice - A Purchase Invoice Value -\n(IRDAN125RP0001V02201415/A0061V02202324)\nEmergency Assistance Wider (IRDAN125A0016V01201314)\nLoss of Personal Belonging - IRDAN125RP0001V02201415/A00023V01202122\n(IRDAN146RPMT0041V01202425/A0063V01202425)\nEnhanced Roadside Assistance Cover (IRDAN125RP0001V02201415/A0076V01202526",
+      "confidence": "high"
+    },
+    "cpaCoverIncluded": {
+      "value": true,
+      "page": 1,
+      "evidence": "Compulsory Deductible (IMT-22) 1,000",
+      "confidence": "medium"
+    },
+    "conflicts": [
+      {
+        "field": "ncbPercent",
+        "values": [
+          {
+            "value": "35",
+            "evidence": "Less: No Claim Bonus (35%)",
+            "page": 1
+          },
+          {
+            "value": "25",
+            "evidence": "NCB 25%",
+            "page": 1
+          },
+          {
+            "value": "25",
+            "evidence": "NCB 25%",
+            "page": 3
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "insurerKey": "hdfc-ergo",
+    "rtoCode": "HR26",
+    "businessType": "rollover",
+    "businessTypeReason": "Previous insurer (TATA AIG GENERAL INSURANCE CO.LTD.) differs from current insurer ⇒ rollover.",
+    "vehicleAgeYears": 3,
+    "vehicleAgeReason": "Policy start year 2026 − manufacture year 2023 = 3."
+  },
+  "rates": {
+    "od": {
+      "applicable": true,
+      "status": "resolved",
+      "ratePercent": 15,
+      "basis": "OD premium",
+      "reason": "Zone 2, slab <10k, Package, Petrol (same for all fuel possibilities)",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Zone 2 · row \"<10k\" · column Package / Petrol / NCB & N-NCB",
+          "quote": "15.00%"
+        },
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Zone 2 · row \"<10k\" · column Package / Non-Petrol / NCB",
+          "quote": "15.00%"
+        }
+      ]
+    },
+    "tp": {
+      "applicable": true,
+      "status": "unsupported",
+      "ratePercent": null,
+      "reason": "The HDFC ERGO grid publishes one Package percentage and no separate TP percentage, and its slab footnote excludes SATP premium. A TP rate is not inferred.",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Footnote",
+          "quote": "Slab will be calculated basis comprehensive + SAOD GWP on PVT CAR (SATP premium is excluded for slab achievement)"
+        }
+      ]
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "reason": "Rate found from cited cells, but it depends on 6 documented assumption(s): Facts that are inferred, not printed; Conflicting values on the policy; Choose premium slab; Classify fuel; Classify NCB; Fuel: rate is the same for every possibility."
+  },
+  "trace": [
+    {
+      "title": "Identify insurer",
+      "decision": "Insurer on policy: \"HDFC ERGO General Insurance Company Limited\" → key hdfc-ergo.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 1,
+          "quote": "HDFC ERGO General Insurance Company Limited",
+          "row": "Insurer"
+        }
+      ]
+    },
+    {
+      "title": "Policy type",
+      "decision": "Policy type: comprehensive.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 2,
+          "quote": "PRIVATE CAR COMPREHENSIVE POLICY",
+          "row": "Policy type"
+        }
+      ]
+    },
+    {
+      "title": "Facts that are inferred, not printed",
+      "decision": "cpaCoverIncluded = true (medium confidence: Compulsory Deductible (IMT-22) 1,000)",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 1,
+          "quote": "Compulsory Deductible (IMT-22) 1,000",
+          "row": "cpaCoverIncluded"
+        }
+      ]
+    },
+    {
+      "title": "Conflicting values on the policy",
+      "decision": "ncbPercent: \"35\" (p1) vs \"25\" (p1) vs \"25\" (p3)",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 1,
+          "quote": "Less: No Claim Bonus (35%)",
+          "row": "ncbPercent"
+        },
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 1,
+          "quote": "NCB 25%",
+          "row": "ncbPercent"
+        },
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 3,
+          "quote": "NCB 25%",
+          "row": "ncbPercent"
+        }
+      ]
+    },
+    {
+      "title": "Select grid",
+      "decision": "Using HDFC ERGO grid: raters/hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Load HDFC ERGO grid",
+      "decision": "Parsed 10 slab rows across 2 zone tables and 32 zone-mapping rows from the PDF text layer. Effective from: 1st Feb'25.",
+      "outcome": "info",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Header",
+          "quote": "Effective from 1st Feb'25"
+        }
+      ]
+    },
+    {
+      "title": "Map RTO to HDFC zone",
+      "decision": "Haryana has entries only in the Zone-2 column (\"Haryana\"). The NCR row agrees (Zone-2).",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 1,
+          "quote": "GURGAON",
+          "row": "RTO"
+        },
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 1,
+          "quote": "HR-26-FB-8239",
+          "row": "Registration"
+        },
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 2,
+          "row": "Zone table · NORTH · Haryana → \"Haryana\" in Zone-2 column"
+        },
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 2,
+          "row": "Zone table · NORTH · NCR → \"NCR\" in Zone-2 column"
+        }
+      ]
+    },
+    {
+      "title": "Choose premium slab",
+      "decision": "OD premium ₹8,053 falls in slab \"<10k\". Slab basis: the footnote counts comprehensive + SAOD premium and excludes SATP premium, so only the OD part of this policy is used.",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 1,
+          "quote": "Net Own Damage Premium (a) 8053",
+          "row": "OD premium"
+        },
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Footnote",
+          "quote": "Slab will be calculated basis comprehensive + SAOD GWP on PVT CAR (SATP premium is excluded for slab achievement)"
+        },
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Zone 2 · row \"<10k\""
+        }
+      ]
+    },
+    {
+      "title": "Classify fuel",
+      "decision": "The policy does not state the fuel type. Both the Petrol and Non-Petrol columns are checked.",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Footnote",
+          "quote": "*Non Petrol includes Diesel, CNG, LPG"
+        },
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Footnote",
+          "quote": "# EV and Hybrid is to be considered in Petrol Grid"
+        }
+      ]
+    },
+    {
+      "title": "Classify NCB",
+      "decision": "NCB 35% → NCB column. The policy shows conflicting NCB values (35 on p1, 25 on p1, 25 on p3), but all of them are above 0%, so the column is still NCB.",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-hdfc-ergo.pdf",
+          "page": 1,
+          "quote": "Less: No Claim Bonus (35%)",
+          "row": "NCB"
+        }
+      ]
+    },
+    {
+      "title": "Fuel: rate is the same for every possibility",
+      "decision": "Checked 2 possibilities (if petrol/EV/hybrid; if diesel/CNG/LPG); all give 15%, so the unknown does not change the answer.",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Zone 2 · row \"<10k\" · column Package / Petrol / NCB & N-NCB",
+          "quote": "15.00%"
+        },
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Zone 2 · row \"<10k\" · column Package / Non-Petrol / NCB",
+          "quote": "15.00%"
+        }
+      ]
+    },
+    {
+      "title": "Read rate cell",
+      "decision": "OD commission = 15% (Zone 2, slab <10k, Package, Petrol (same for all fuel possibilities)).",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Zone 2 · row \"<10k\" · column Package / Petrol / NCB & N-NCB",
+          "quote": "15.00%"
+        },
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Zone 2 · row \"<10k\" · column Package / Non-Petrol / NCB",
+          "quote": "15.00%"
+        }
+      ]
+    },
+    {
+      "title": "TP component",
+      "decision": "The HDFC ERGO grid publishes one Package percentage and no separate TP percentage, and its slab footnote excludes SATP premium. A TP rate is not inferred.",
+      "outcome": "info",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf",
+          "page": 1,
+          "row": "Footnote",
+          "quote": "Slab will be calculated basis comprehensive + SAOD GWP on PVT CAR (SATP premium is excluded for slab achievement)"
+        }
+      ]
+    }
+  ],
+  "grid": {
+    "insurer": "HDFC ERGO",
+    "file": "hdfc-ergo/feb-2025/Pvt Car New Grid Eff 1st Feb'25 (HDFC ergo) 1.pdf"
+  }
+}

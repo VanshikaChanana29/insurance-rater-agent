@@ -1,0 +1,150 @@
+{
+  "model": "gemini-2.5-flash",
+  "facts": {
+    "insurer": {
+      "value": "Go Digit General Insurance Ltd.",
+      "page": 1,
+      "evidence": "Go Digit General Insurance Ltd.",
+      "confidence": "high"
+    },
+    "previousInsurer": {
+      "value": "Go Digit General Insurance Limited",
+      "page": 2,
+      "evidence": "Go Digit General Insurance Limited",
+      "confidence": "high"
+    },
+    "businessTypeStated": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "policyType": {
+      "value": "satp",
+      "page": 1,
+      "evidence": "Digit Private Car Liability Only Policy",
+      "confidence": "high"
+    },
+    "make": {
+      "value": "HYUNDAI",
+      "page": 1,
+      "evidence": "HYUNDAI",
+      "confidence": "high"
+    },
+    "model": {
+      "value": "SANTRO",
+      "page": 1,
+      "evidence": "SANTRO NEW/1.1MT CORPORATE",
+      "confidence": "high"
+    },
+    "variant": {
+      "value": "NEW/1.1MT CORPORATE",
+      "page": 1,
+      "evidence": "SANTRO NEW/1.1MT CORPORATE",
+      "confidence": "high"
+    },
+    "fuel": {
+      "value": "petrol",
+      "page": 1,
+      "evidence": "Fuel Type Petrol",
+      "confidence": "high"
+    },
+    "registrationNumber": {
+      "value": "UP78FZ1372",
+      "page": 1,
+      "evidence": "UP78FZ1372",
+      "confidence": "high"
+    },
+    "rtoLocation": {
+      "value": "Kanpur",
+      "page": 1,
+      "evidence": "Kanpur",
+      "confidence": "high"
+    },
+    "rtoState": {
+      "value": "UTTAR PRADESH",
+      "page": 1,
+      "evidence": "UTTAR PRADESH",
+      "confidence": "high"
+    },
+    "cc": {
+      "value": 1086,
+      "page": 1,
+      "evidence": "Cubic Capacity 1086 CC",
+      "confidence": "high"
+    },
+    "manufactureYear": {
+      "value": null,
+      "page": 1,
+      "evidence": "Year of Mfg. 0001-01-01",
+      "confidence": "low"
+    },
+    "registrationDate": {
+      "value": "2019",
+      "page": 1,
+      "evidence": "Year of Regn. 2019",
+      "confidence": "high"
+    },
+    "policyStartDate": {
+      "value": "2026-03-25",
+      "page": 1,
+      "evidence": "25-Mar-2026 00:00:01",
+      "confidence": "high"
+    },
+    "policyEndDate": {
+      "value": "2027-03-24",
+      "page": 1,
+      "evidence": "24-Mar-2027 23:59:59",
+      "confidence": "high"
+    },
+    "previousPolicyEndDate": {
+      "value": "2026-03-24",
+      "page": 2,
+      "evidence": "Previous Policy Expiry Date 24-Mar-2026",
+      "confidence": "high"
+    },
+    "ncbPercent": {
+      "value": 0,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "odPremium": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "tpPremium": {
+      "value": 3416,
+      "page": 2,
+      "evidence": "Basic Third-Party Liability () 3416.00",
+      "confidence": "high"
+    },
+    "netPremium": {
+      "value": 3466,
+      "page": 2,
+      "evidence": "Net Premium () 3466.00",
+      "confidence": "high"
+    },
+    "totalPremium": {
+      "value": 4089.88,
+      "page": 2,
+      "evidence": "Final Premium () 4089.88",
+      "confidence": "high"
+    },
+    "addOns": {
+      "value": [],
+      "page": 1,
+      "evidence": "AddOn Cover AddOn Coverage Details UIN",
+      "confidence": "high"
+    },
+    "cpaCoverIncluded": {
+      "value": false,
+      "page": 3,
+      "evidence": "PA Owner Driver Declaration:The Policy has been issued without Compulsory Personal Accident Cover to Owner Driver on the basis of your declaration that you do not hold a valid Driving License",
+      "confidence": "high"
+    },
+    "conflicts": []
+  }
+}

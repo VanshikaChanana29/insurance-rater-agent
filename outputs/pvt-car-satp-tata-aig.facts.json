@@ -1,0 +1,150 @@
+{
+  "model": "gemini-2.5-flash",
+  "facts": {
+    "insurer": {
+      "value": "TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+      "page": 1,
+      "evidence": "TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+      "confidence": "high"
+    },
+    "previousInsurer": {
+      "value": "TATA AIG GENERAL INSURANCE CO.LTD.",
+      "page": 11,
+      "evidence": "Name of the Insurer: TATA AIG GENERAL INSURANCE CO.LTD.",
+      "confidence": "high"
+    },
+    "businessTypeStated": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "policyType": {
+      "value": "satp",
+      "page": 1,
+      "evidence": "Auto Secure - Liability Only Policy",
+      "confidence": "high"
+    },
+    "make": {
+      "value": "MARUTI",
+      "page": 4,
+      "evidence": "MARUTI / ZEN ESTILO /",
+      "confidence": "high"
+    },
+    "model": {
+      "value": "ZEN ESTILO",
+      "page": 4,
+      "evidence": "MARUTI / ZEN ESTILO /",
+      "confidence": "high"
+    },
+    "variant": {
+      "value": "LXI CNG",
+      "page": 4,
+      "evidence": "LXI CNG",
+      "confidence": "high"
+    },
+    "fuel": {
+      "value": "cng",
+      "page": 4,
+      "evidence": "Fuel Type CNG",
+      "confidence": "high"
+    },
+    "registrationNumber": {
+      "value": "DL 9C AB 2893",
+      "page": 4,
+      "evidence": "Registration No. DL 9C AB 2893",
+      "confidence": "high"
+    },
+    "rtoLocation": {
+      "value": "DELHI",
+      "page": 4,
+      "evidence": "RTO Location DELHI",
+      "confidence": "high"
+    },
+    "rtoState": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "cc": {
+      "value": 998,
+      "page": 4,
+      "evidence": "CC/KW 998",
+      "confidence": "high"
+    },
+    "manufactureYear": {
+      "value": 2011,
+      "page": 4,
+      "evidence": "Mfg. Year 2011",
+      "confidence": "high"
+    },
+    "registrationDate": {
+      "value": "2011-11-02",
+      "page": 4,
+      "evidence": "Date of Registration 02/11/2011",
+      "confidence": "high"
+    },
+    "policyStartDate": {
+      "value": "2026-04-01",
+      "page": 1,
+      "evidence": "01/04/2026 (00:00 Hrs)",
+      "confidence": "high"
+    },
+    "policyEndDate": {
+      "value": "2027-03-31",
+      "page": 1,
+      "evidence": "31/03/2027 (Midnight)",
+      "confidence": "high"
+    },
+    "previousPolicyEndDate": {
+      "value": "2024-08-30",
+      "page": 11,
+      "evidence": "2. Date of Expiry: 30/08/2024",
+      "confidence": "high"
+    },
+    "ncbPercent": {
+      "value": 0,
+      "page": 11,
+      "evidence": "6. NCB in Previous Policy: NA",
+      "confidence": "high"
+    },
+    "odPremium": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "tpPremium": {
+      "value": 2154,
+      "page": 5,
+      "evidence": "Net Premium (B) 2154",
+      "confidence": "high"
+    },
+    "netPremium": {
+      "value": 2154,
+      "page": 5,
+      "evidence": "Net Premium (B) 2154",
+      "confidence": "high"
+    },
+    "totalPremium": {
+      "value": 2542,
+      "page": 1,
+      "evidence": "Premium Amount (Including GST) 2542",
+      "confidence": "high"
+    },
+    "addOns": {
+      "value": [],
+      "page": 12,
+      "evidence": "Add-On Covers Opted: NA",
+      "confidence": "high"
+    },
+    "cpaCoverIncluded": {
+      "value": false,
+      "page": 1,
+      "evidence": "Compulsory PA Cover for Owner-Driver NA",
+      "confidence": "high"
+    },
+    "conflicts": []
+  }
+}

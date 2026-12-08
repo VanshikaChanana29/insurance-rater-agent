@@ -1,0 +1,179 @@
+{
+  "model": "gemini-2.5-flash",
+  "facts": {
+    "insurer": {
+      "value": "HDFC ERGO General Insurance Company Limited",
+      "page": 1,
+      "evidence": "HDFC ERGO General Insurance Company Limited",
+      "confidence": "high"
+    },
+    "previousInsurer": {
+      "value": "TATA AIG GENERAL INSURANCE CO.LTD.",
+      "page": 1,
+      "evidence": "TATA AIG GENERAL INSURANCE CO.LTD.",
+      "confidence": "high"
+    },
+    "businessTypeStated": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "policyType": {
+      "value": "comprehensive",
+      "page": 2,
+      "evidence": "PRIVATE CAR COMPREHENSIVE POLICY",
+      "confidence": "high"
+    },
+    "make": {
+      "value": "MAHINDRA",
+      "page": 1,
+      "evidence": "MAHINDRA",
+      "confidence": "high"
+    },
+    "model": {
+      "value": "BOLERO",
+      "page": 1,
+      "evidence": "BOLERO NEO-N10 (R)",
+      "confidence": "high"
+    },
+    "variant": {
+      "value": "NEO-N10 (R)",
+      "page": 1,
+      "evidence": "BOLERO NEO-N10 (R)",
+      "confidence": "high"
+    },
+    "fuel": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "registrationNumber": {
+      "value": "HR-26-FB-8239",
+      "page": 1,
+      "evidence": "HR-26-FB-8239",
+      "confidence": "high"
+    },
+    "rtoLocation": {
+      "value": "GURGAON",
+      "page": 1,
+      "evidence": "GURGAON",
+      "confidence": "high"
+    },
+    "rtoState": {
+      "value": "HARYANA",
+      "page": 1,
+      "evidence": "HARYANA - 122002",
+      "confidence": "high"
+    },
+    "cc": {
+      "value": 1493,
+      "page": 1,
+      "evidence": "1493",
+      "confidence": "high"
+    },
+    "manufactureYear": {
+      "value": 2023,
+      "page": 1,
+      "evidence": "2023",
+      "confidence": "high"
+    },
+    "registrationDate": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "policyStartDate": {
+      "value": "2026-03-29",
+      "page": 1,
+      "evidence": "From 29/03/2026 00:01 hrs",
+      "confidence": "high"
+    },
+    "policyEndDate": {
+      "value": "2027-03-28",
+      "page": 1,
+      "evidence": "To 28 Mar, 2027 23:59",
+      "confidence": "high"
+    },
+    "previousPolicyEndDate": {
+      "value": "2026-03-28",
+      "page": 1,
+      "evidence": "29/03/2025 to 28/03/2026",
+      "confidence": "high"
+    },
+    "ncbPercent": {
+      "value": 35,
+      "page": 1,
+      "evidence": "Less: No Claim Bonus (35%)",
+      "confidence": "high"
+    },
+    "odPremium": {
+      "value": 8053,
+      "page": 1,
+      "evidence": "Net Own Damage Premium (a) 8053",
+      "confidence": "high"
+    },
+    "tpPremium": {
+      "value": 3816,
+      "page": 1,
+      "evidence": "Net Liability Premium (b) 3816",
+      "confidence": "high"
+    },
+    "netPremium": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "totalPremium": {
+      "value": 14005,
+      "page": 1,
+      "evidence": "Total Premium 14005",
+      "confidence": "high"
+    },
+    "addOns": {
+      "value": [
+        "Zero Depreciation",
+        "Engine and Gear box Protection",
+        "Cost of Consumables",
+        "Return to Invoice - A Purchase Invoice Value",
+        "Emergency Assistance Wider",
+        "Loss of Personal Belonging",
+        "Enhanced Roadside Assistance Cover"
+      ],
+      "page": 1,
+      "evidence": "Zero Depreciation (IRDAN125A0021V01201415)\nEngine and Gear box Protection (IRDAN125A0004V01201213)\nCost of Consumables (IRDAN125A0003V01201213)\nReturn to Invoice - A Purchase Invoice Value -\n(IRDAN125RP0001V02201415/A0061V02202324)\nEmergency Assistance Wider (IRDAN125A0016V01201314)\nLoss of Personal Belonging - IRDAN125RP0001V02201415/A00023V01202122\n(IRDAN146RPMT0041V01202425/A0063V01202425)\nEnhanced Roadside Assistance Cover (IRDAN125RP0001V02201415/A0076V01202526",
+      "confidence": "high"
+    },
+    "cpaCoverIncluded": {
+      "value": true,
+      "page": 1,
+      "evidence": "Compulsory Deductible (IMT-22) 1,000",
+      "confidence": "medium"
+    },
+    "conflicts": [
+      {
+        "field": "ncbPercent",
+        "values": [
+          {
+            "value": "35",
+            "evidence": "Less: No Claim Bonus (35%)",
+            "page": 1
+          },
+          {
+            "value": "25",
+            "evidence": "NCB 25%",
+            "page": 1
+          },
+          {
+            "value": "25",
+            "evidence": "NCB 25%",
+            "page": 3
+          }
+        ]
+      }
+    ]
+  }
+}

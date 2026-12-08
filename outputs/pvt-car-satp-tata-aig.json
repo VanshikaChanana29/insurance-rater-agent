@@ -1,0 +1,472 @@
+{
+  "file": "pvt-car-satp-tata-aig.pdf",
+  "model": "gemini-2.5-flash",
+  "status": "resolved",
+  "facts": {
+    "insurer": {
+      "value": "TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+      "page": 1,
+      "evidence": "TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+      "confidence": "high"
+    },
+    "previousInsurer": {
+      "value": "TATA AIG GENERAL INSURANCE CO.LTD.",
+      "page": 11,
+      "evidence": "Name of the Insurer: TATA AIG GENERAL INSURANCE CO.LTD.",
+      "confidence": "high"
+    },
+    "businessTypeStated": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "policyType": {
+      "value": "satp",
+      "page": 1,
+      "evidence": "Auto Secure - Liability Only Policy",
+      "confidence": "high"
+    },
+    "make": {
+      "value": "MARUTI",
+      "page": 4,
+      "evidence": "MARUTI / ZEN ESTILO /",
+      "confidence": "high"
+    },
+    "model": {
+      "value": "ZEN ESTILO",
+      "page": 4,
+      "evidence": "MARUTI / ZEN ESTILO /",
+      "confidence": "high"
+    },
+    "variant": {
+      "value": "LXI CNG",
+      "page": 4,
+      "evidence": "LXI CNG",
+      "confidence": "high"
+    },
+    "fuel": {
+      "value": "cng",
+      "page": 4,
+      "evidence": "Fuel Type CNG",
+      "confidence": "high"
+    },
+    "registrationNumber": {
+      "value": "DL 9C AB 2893",
+      "page": 4,
+      "evidence": "Registration No. DL 9C AB 2893",
+      "confidence": "high"
+    },
+    "rtoLocation": {
+      "value": "DELHI",
+      "page": 4,
+      "evidence": "RTO Location DELHI",
+      "confidence": "high"
+    },
+    "rtoState": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "cc": {
+      "value": 998,
+      "page": 4,
+      "evidence": "CC/KW 998",
+      "confidence": "high"
+    },
+    "manufactureYear": {
+      "value": 2011,
+      "page": 4,
+      "evidence": "Mfg. Year 2011",
+      "confidence": "high"
+    },
+    "registrationDate": {
+      "value": "2011-11-02",
+      "page": 4,
+      "evidence": "Date of Registration 02/11/2011",
+      "confidence": "high"
+    },
+    "policyStartDate": {
+      "value": "2026-04-01",
+      "page": 1,
+      "evidence": "01/04/2026 (00:00 Hrs)",
+      "confidence": "high"
+    },
+    "policyEndDate": {
+      "value": "2027-03-31",
+      "page": 1,
+      "evidence": "31/03/2027 (Midnight)",
+      "confidence": "high"
+    },
+    "previousPolicyEndDate": {
+      "value": "2024-08-30",
+      "page": 11,
+      "evidence": "2. Date of Expiry: 30/08/2024",
+      "confidence": "high"
+    },
+    "ncbPercent": {
+      "value": 0,
+      "page": 11,
+      "evidence": "6. NCB in Previous Policy: NA",
+      "confidence": "high"
+    },
+    "odPremium": {
+      "value": null,
+      "page": null,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "tpPremium": {
+      "value": 2154,
+      "page": 5,
+      "evidence": "Net Premium (B) 2154",
+      "confidence": "high"
+    },
+    "netPremium": {
+      "value": 2154,
+      "page": 5,
+      "evidence": "Net Premium (B) 2154",
+      "confidence": "high"
+    },
+    "totalPremium": {
+      "value": 2542,
+      "page": 1,
+      "evidence": "Premium Amount (Including GST) 2542",
+      "confidence": "high"
+    },
+    "addOns": {
+      "value": [],
+      "page": 12,
+      "evidence": "Add-On Covers Opted: NA",
+      "confidence": "high"
+    },
+    "cpaCoverIncluded": {
+      "value": false,
+      "page": 1,
+      "evidence": "Compulsory PA Cover for Owner-Driver NA",
+      "confidence": "high"
+    },
+    "conflicts": []
+  },
+  "derived": {
+    "insurerKey": "tata-aig",
+    "rtoCode": "DL9C",
+    "businessType": "renewal",
+    "businessTypeReason": "Current insurer and previous insurer are the same (TATA AIG GENERAL INSURANCE CO.LTD.) ⇒ renewal.",
+    "vehicleAgeYears": 15,
+    "vehicleAgeReason": "Policy start year 2026 − manufacture year 2011 = 15."
+  },
+  "rates": {
+    "od": {
+      "applicable": false,
+      "status": "not_applicable",
+      "ratePercent": null,
+      "reason": "Stand-alone TP policy: there is no OD cover.",
+      "citations": []
+    },
+    "tp": {
+      "applicable": true,
+      "status": "resolved",
+      "ratePercent": 38,
+      "basis": "Net premium",
+      "reason": "Renewal · CNG · SATP @ DELHI (same for all segment / location / ncb / add-on possibilities)",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V511",
+          "quote": "Compact | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V515",
+          "quote": "MPV SUV | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V519",
+          "quote": "Mid Size | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V523",
+          "quote": "Ultra High End | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V527",
+          "quote": "Mini | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V531",
+          "quote": "High End | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V535",
+          "quote": "Quadricycle | Renewal | CNG | SATP @ DELHI = 0.38"
+        }
+      ]
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "reason": "Rate found from cited cells, but it depends on 2 documented assumption(s): Find grid rows; Segment / location / NCB / add-on: rate is the same for every possibility."
+  },
+  "trace": [
+    {
+      "title": "Identify insurer",
+      "decision": "Insurer on policy: \"TATA AIG GENERAL INSURANCE COMPANY LIMITED\" → key tata-aig.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-satp-tata-aig.pdf",
+          "page": 1,
+          "quote": "TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+          "row": "Insurer"
+        }
+      ]
+    },
+    {
+      "title": "Policy type",
+      "decision": "Policy type: satp.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-satp-tata-aig.pdf",
+          "page": 1,
+          "quote": "Auto Secure - Liability Only Policy",
+          "row": "Policy type"
+        }
+      ]
+    },
+    {
+      "title": "Select grid",
+      "decision": "Using Tata AIG grid: raters/tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx"
+        }
+      ]
+    },
+    {
+      "title": "Load Tata AIG grid",
+      "decision": "Sheet 'Pvtcar': \"Standard Grid for Pvt Car LOB to be applicable from 1st Nov'25 policies\". Premium basis: \"Package/SAOD % on OD Premium; SATP % on Net Premium\".",
+      "outcome": "info",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "F1:F2",
+          "quote": "Standard Grid for Pvt Car LOB to be applicable from 1st Nov'25 policies / Package/SAOD % on OD Premium; SATP % on Net Premium"
+        }
+      ]
+    },
+    {
+      "title": "Long-term TP check",
+      "decision": "The TP period is one year, so guideline C9 (\"LTTP not be considered for premium slab as well as payout %\") does not apply.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-satp-tata-aig.pdf",
+          "page": 1,
+          "quote": "01/04/2026 (00:00 Hrs)",
+          "row": "Start"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "General Guidelines",
+          "range": "C9",
+          "quote": "LTTP not be considered for premium slab as well as payout %"
+        }
+      ]
+    },
+    {
+      "title": "Business type",
+      "decision": "Current insurer and previous insurer are the same (TATA AIG GENERAL INSURANCE CO.LTD.) ⇒ renewal. → \"Renewal\" rows.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-satp-tata-aig.pdf",
+          "page": 11,
+          "quote": "Name of the Insurer: TATA AIG GENERAL INSURANCE CO.LTD.",
+          "row": "Previous insurer"
+        },
+        {
+          "kind": "policy",
+          "file": "pvt-car-satp-tata-aig.pdf",
+          "page": 1,
+          "quote": "TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+          "row": "Insurer"
+        }
+      ]
+    },
+    {
+      "title": "Classify fuel",
+      "decision": "Fuel \"cng\" → Fuel Type \"CNG\".",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-satp-tata-aig.pdf",
+          "page": 4,
+          "quote": "Fuel Type CNG",
+          "row": "Fuel"
+        }
+      ]
+    },
+    {
+      "title": "Map RTO to location column",
+      "decision": "\"DELHI\" matches location column \"DELHI\" → V \"DELHI\".",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-satp-tata-aig.pdf",
+          "page": 4,
+          "quote": "RTO Location DELHI",
+          "row": "RTO location"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V5",
+          "quote": "DELHI"
+        }
+      ]
+    },
+    {
+      "title": "Find grid rows",
+      "decision": "7 candidate rows (Renewal · CNG · SATP), one per segment type: Compact, MPV SUV, Mid Size, Ultra High End, Mini, High End, Quadricycle. The workbook has no make/model-to-segment table, so the vehicle's segment (\"MARUTI ZEN ESTILO\") cannot be looked up directly. 7 of these rows are hidden by a saved AutoFilter (Section Text = Package). They are read as data anyway: a filter is a view setting, not a withdrawal.",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "G511:L511",
+          "quote": "Compact | Renewal | CNG | SATP | All | All"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "G535:L535",
+          "quote": "Quadricycle | Renewal | CNG | SATP | All | All"
+        }
+      ]
+    },
+    {
+      "title": "Segment / location / NCB / add-on: rate is the same for every possibility",
+      "decision": "Checked 7 possibilities (Compact · All/All @ DELHI (V511); MPV SUV · All/All @ DELHI (V515); Mid Size · All/All @ DELHI (V519); Ultra High End · All/All @ DELHI (V523); Mini · All/All @ DELHI (V527); High End · All/All @ DELHI (V531); Quadricycle · All/All @ DELHI (V535)); all give 38%, so the unknown does not change the answer.",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V511",
+          "quote": "Compact | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V515",
+          "quote": "MPV SUV | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V519",
+          "quote": "Mid Size | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V523",
+          "quote": "Ultra High End | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V527",
+          "quote": "Mini | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V531",
+          "quote": "High End | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V535",
+          "quote": "Quadricycle | Renewal | CNG | SATP @ DELHI = 0.38"
+        }
+      ]
+    },
+    {
+      "title": "Read rate cell",
+      "decision": "TP commission = 38% on Net premium (Renewal · CNG · SATP @ DELHI (same for all segment / location / ncb / add-on possibilities)).",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V511",
+          "quote": "Compact | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V515",
+          "quote": "MPV SUV | Renewal | CNG | SATP @ DELHI = 0.38"
+        },
+        {
+          "kind": "grid",
+          "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx",
+          "sheet": "Pvtcar",
+          "range": "V519",
+          "quote": "Mid Size | Renewal | CNG | SATP @ DELHI = 0.38"
+        }
+      ]
+    }
+  ],
+  "grid": {
+    "insurer": "Tata AIG",
+    "file": "tata-aig/march-2026/Tata AIG Standard Grid_Communication_Mar'26_F_v2_0212.xlsx"
+  }
+}

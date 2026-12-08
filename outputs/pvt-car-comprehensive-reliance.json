@@ -1,0 +1,479 @@
+{
+  "file": "pvt-car-comprehensive-reliance.pdf",
+  "model": "gemini-2.5-flash",
+  "status": "resolved",
+  "facts": {
+    "insurer": {
+      "value": "Reliance General Insurance Company Limited",
+      "page": 2,
+      "evidence": "Reliance General Insurance Company Limited",
+      "confidence": "high"
+    },
+    "previousInsurer": {
+      "value": "Reliance General Insurance Company Ltd.",
+      "page": 13,
+      "evidence": "Full Name of previous insurer Reliance General Insurance Company Ltd.",
+      "confidence": "high"
+    },
+    "businessTypeStated": {
+      "value": "Renewal of Policy",
+      "page": 9,
+      "evidence": "Renewal of Policy",
+      "confidence": "high"
+    },
+    "policyType": {
+      "value": "comprehensive",
+      "page": 2,
+      "evidence": "Reliance Private Car Package Policy- Schedule",
+      "confidence": "high"
+    },
+    "make": {
+      "value": "RENAULT",
+      "page": 2,
+      "evidence": "RENAULT KWID 1.0 RXT O",
+      "confidence": "high"
+    },
+    "model": {
+      "value": "KWID",
+      "page": 2,
+      "evidence": "RENAULT KWID 1.0 RXT O",
+      "confidence": "high"
+    },
+    "variant": {
+      "value": "1.0 RXT O",
+      "page": 2,
+      "evidence": "RENAULT KWID 1.0 RXT O",
+      "confidence": "high"
+    },
+    "fuel": {
+      "value": "petrol",
+      "page": 5,
+      "evidence": "Inferred from model RENAULT KWID 1.0 RXT O sold in petrol fuel only.",
+      "confidence": "medium"
+    },
+    "registrationNumber": {
+      "value": "UP16CS5830",
+      "page": 2,
+      "evidence": "UP16CS5830",
+      "confidence": "high"
+    },
+    "rtoLocation": {
+      "value": "Noida",
+      "page": 2,
+      "evidence": "UTTAR PRADESH - Noida",
+      "confidence": "high"
+    },
+    "rtoState": {
+      "value": "UTTAR PRADESH",
+      "page": 2,
+      "evidence": "UTTAR PRADESH - Noida",
+      "confidence": "high"
+    },
+    "cc": {
+      "value": 999,
+      "page": 2,
+      "evidence": "999",
+      "confidence": "high"
+    },
+    "manufactureYear": {
+      "value": 2020,
+      "page": 2,
+      "evidence": "OCT-2020",
+      "confidence": "high"
+    },
+    "registrationDate": {
+      "value": "2020-12-24",
+      "page": 5,
+      "evidence": "Date of Registration 24-Dec-2020",
+      "confidence": "high"
+    },
+    "policyStartDate": {
+      "value": "2025-12-23",
+      "page": 2,
+      "evidence": "From 00:00 Hrs on 23-Dec-2025 to Midnight of 22-Dec-2026",
+      "confidence": "high"
+    },
+    "policyEndDate": {
+      "value": "2026-12-22",
+      "page": 2,
+      "evidence": "From 00:00 Hrs on 23-Dec-2025 to Midnight of 22-Dec-2026",
+      "confidence": "high"
+    },
+    "previousPolicyEndDate": {
+      "value": "2025-12-22",
+      "page": 13,
+      "evidence": "Previous Policy Expiry 22-Dec-25",
+      "confidence": "high"
+    },
+    "ncbPercent": {
+      "value": 25,
+      "page": 2,
+      "evidence": "Deduct 25 % for NCB",
+      "confidence": "high"
+    },
+    "odPremium": {
+      "value": 4714,
+      "page": 2,
+      "evidence": "TOTAL OWN DAMAGE PREMIUM 4,714.00",
+      "confidence": "high"
+    },
+    "tpPremium": {
+      "value": 2519,
+      "page": 2,
+      "evidence": "TOTAL LIABILITY PREMIUM 2,519.00",
+      "confidence": "high"
+    },
+    "netPremium": {
+      "value": 7233,
+      "page": 2,
+      "evidence": "TOTAL PACKAGE PREMIUM (Sec I + II + III) 7,233.00",
+      "confidence": "high"
+    },
+    "totalPremium": {
+      "value": 8535,
+      "page": 2,
+      "evidence": "TOTAL PREMIUM PAYABLE (₹) 8,535.00",
+      "confidence": "high"
+    },
+    "addOns": {
+      "value": [
+        "Nil Depreciation Cover",
+        "Consumable Expenses",
+        "Engine Protector",
+        "Key Protect cover"
+      ],
+      "page": 5,
+      "evidence": "Selected add-on covers checked on page 5",
+      "confidence": "high"
+    },
+    "cpaCoverIncluded": {
+      "value": true,
+      "page": 2,
+      "evidence": "Compulsory PA cover to Owner Driver 375.00",
+      "confidence": "high"
+    },
+    "conflicts": []
+  },
+  "derived": {
+    "insurerKey": "reliance-indusind",
+    "rtoCode": "UP16",
+    "businessType": "renewal",
+    "businessTypeReason": "Current insurer and previous insurer are the same (Reliance General Insurance Company Ltd.) ⇒ renewal.",
+    "vehicleAgeYears": 5,
+    "vehicleAgeReason": "Policy start year 2025 − manufacture year 2020 = 5."
+  },
+  "rates": {
+    "od": {
+      "applicable": true,
+      "status": "resolved",
+      "ratePercent": 17.5,
+      "basis": "OD premium",
+      "reason": "Delhi, Petrol/Bifuel/Comp, less 5 points for < 1000 CC",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "C11",
+          "quote": "Delhi | Petrol/Bifuel/Comp = 22.5"
+        },
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "H3",
+          "quote": "Payout for < 1000 CC, PO will be 5% lesser than the above Grid"
+        }
+      ]
+    },
+    "tp": {
+      "applicable": true,
+      "status": "resolved",
+      "ratePercent": 0,
+      "basis": "TP premium",
+      "reason": "Terms & Conditions H2: \"payout will made on OD Premium\". The TP premium on a package policy earns no payout.",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "H2",
+          "quote": "payout will made on OD Premium"
+        }
+      ]
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "reason": "Rate found from cited cells, but it depends on 2 documented assumption(s): Facts that are inferred, not printed; Apply footnote: engine below 1000 CC."
+  },
+  "trace": [
+    {
+      "title": "Identify insurer",
+      "decision": "Insurer on policy: \"Reliance General Insurance Company Limited\" → key reliance-indusind.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 2,
+          "quote": "Reliance General Insurance Company Limited",
+          "row": "Insurer"
+        }
+      ]
+    },
+    {
+      "title": "Policy type",
+      "decision": "Policy type: comprehensive.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 2,
+          "quote": "Reliance Private Car Package Policy- Schedule",
+          "row": "Policy type"
+        }
+      ]
+    },
+    {
+      "title": "Facts that are inferred, not printed",
+      "decision": "fuel = \"petrol\" (medium confidence: Inferred from model RENAULT KWID 1.0 RXT O sold in petrol fuel only.)",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 5,
+          "quote": "Inferred from model RENAULT KWID 1.0 RXT O sold in petrol fuel only.",
+          "row": "fuel"
+        }
+      ]
+    },
+    {
+      "title": "Select grid",
+      "decision": "Using Reliance General (IndusInd) grid: raters/reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx"
+        }
+      ]
+    },
+    {
+      "title": "Map RTO to region",
+      "decision": "RTO UP16 → Region_City \"Delhi\", zone NORTH.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 2,
+          "quote": "UP16CS5830",
+          "row": "Registration"
+        },
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 2,
+          "quote": "UTTAR PRADESH - Noida",
+          "row": "RTO location"
+        },
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "RTO List",
+          "range": "A1253:E1253",
+          "quote": "UP16 | Delhi | NORTH"
+        }
+      ]
+    },
+    {
+      "title": "Look up model segment",
+      "decision": "RENAULT KWID → segment \"SMALL\" (model \"KWID\"). The private-car comp/SAOD grid does not vary by segment; the segment is recorded for the hygiene check (make/model and CC must match the policy).",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "Make Model wise segment",
+          "range": "A397:C397",
+          "quote": "KWID → SMALL"
+        }
+      ]
+    },
+    {
+      "title": "Business type",
+      "decision": "Current insurer and previous insurer are the same (Reliance General Insurance Company Ltd.) ⇒ renewal. Sheet 'PRIVATE CAR COMP, SAOD & STP' is \"Pvt Car Old Business Grid- Jan-26\" (renewal/rollover). Note: the sheet title says Jan-26 inside the FEB 26 workbook; it is the only private-car comp/SAOD table supplied.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 13,
+          "quote": "Full Name of previous insurer Reliance General Insurance Company Ltd.",
+          "row": "Previous insurer"
+        },
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "A1",
+          "quote": "Pvt Car Old Business Grid- Jan-26"
+        }
+      ]
+    },
+    {
+      "title": "Find region row",
+      "decision": "Region \"Delhi\" is listed in row 11 (\"Delhi\").",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "A11:F11",
+          "quote": "Delhi"
+        }
+      ]
+    },
+    {
+      "title": "Classify fuel",
+      "decision": "Fuel \"petrol\" → column C (\"Petrol/Bifuel/Comp\").",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 5,
+          "quote": "Inferred from model RENAULT KWID 1.0 RXT O sold in petrol fuel only.",
+          "row": "Fuel"
+        },
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "C2:D2",
+          "quote": "Petrol/Bifuel/Comp | Diesel/EV/Comp"
+        }
+      ]
+    },
+    {
+      "title": "Apply footnote: engine below 1000 CC",
+      "decision": "Engine 999 cc < 1000. Footnote H3 (\"Payout for < 1000 CC, PO will be 5% lesser than the above Grid\") is read as 5 percentage points off the grid rate: 22.5% → 17.5%. (A relative 5% reduction would give 21.375%. Percentage points is the usual reading of \"PO will be 5% lesser\".)",
+      "outcome": "assumption",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 2,
+          "quote": "999",
+          "row": "CC"
+        },
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "H3",
+          "quote": "Payout for < 1000 CC, PO will be 5% lesser than the above Grid"
+        }
+      ]
+    },
+    {
+      "title": "Check footnote: add-on bundle",
+      "decision": "No Tyre or Return-to-Invoice add-on was found (add-ons: Nil Depreciation Cover, Consumable Expenses, Engine Protector, Key Protect cover), so footnote H6 does not apply.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 5,
+          "quote": "Selected add-on covers checked on page 5",
+          "row": "Add-ons"
+        },
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "H6",
+          "quote": "Addon Bundle (Tyre / RTI) if Sourced, 2.5% Additional Payout Shall be offered"
+        }
+      ]
+    },
+    {
+      "title": "Check footnote: stand-alone ZD",
+      "decision": "Footnote H4 (\"Standlone ZD policies 2.5%will be redused from the above Grid\") is for stand-alone zero-depreciation policies only, so it does not apply here.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "H4",
+          "quote": "Standlone ZD policies 2.5%will be redused from the above Grid"
+        }
+      ]
+    },
+    {
+      "title": "Check hygiene rule: CPA",
+      "decision": "Compulsory PA cover is present, so the 1% CPA deduction does not apply.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "policy",
+          "file": "pvt-car-comprehensive-reliance.pdf",
+          "page": 2,
+          "quote": "Compulsory PA cover to Owner Driver 375.00",
+          "row": "CPA"
+        },
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "Enabler, PO Guidelines & T&C",
+          "range": "A47",
+          "quote": "3.CPA is mandatoryfor all policies,Else 1% PO shall be deducted from the overall PO."
+        }
+      ]
+    },
+    {
+      "title": "Final OD rate",
+      "decision": "OD commission = 17.5% (Delhi, Petrol/Bifuel/Comp, less 5 points for < 1000 CC).",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "C11",
+          "quote": "Delhi | Petrol/Bifuel/Comp = 22.5"
+        },
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "H3",
+          "quote": "Payout for < 1000 CC, PO will be 5% lesser than the above Grid"
+        }
+      ]
+    },
+    {
+      "title": "TP component",
+      "decision": "Terms & Conditions H2: \"payout will made on OD Premium\". The TP premium on a package policy earns no payout.",
+      "outcome": "ok",
+      "citations": [
+        {
+          "kind": "grid",
+          "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx",
+          "sheet": "PRIVATE CAR COMP, SAOD & STP",
+          "range": "H2",
+          "quote": "payout will made on OD Premium"
+        }
+      ]
+    }
+  ],
+  "grid": {
+    "insurer": "Reliance General (IndusInd)",
+    "file": "reliance-indusind/feb-2026/Reliance Broking Premier  FEB 26 Grid.xlsx"
+  }
+}

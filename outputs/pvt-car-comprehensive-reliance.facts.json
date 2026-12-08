@@ -1,0 +1,155 @@
+{
+  "model": "gemini-2.5-flash",
+  "facts": {
+    "insurer": {
+      "value": "Reliance General Insurance Company Limited",
+      "page": 2,
+      "evidence": "Reliance General Insurance Company Limited",
+      "confidence": "high"
+    },
+    "previousInsurer": {
+      "value": "Reliance General Insurance Company Ltd.",
+      "page": 13,
+      "evidence": "Full Name of previous insurer Reliance General Insurance Company Ltd.",
+      "confidence": "high"
+    },
+    "businessTypeStated": {
+      "value": "Renewal of Policy",
+      "page": 9,
+      "evidence": "Renewal of Policy",
+      "confidence": "high"
+    },
+    "policyType": {
+      "value": "comprehensive",
+      "page": 2,
+      "evidence": "Reliance Private Car Package Policy- Schedule",
+      "confidence": "high"
+    },
+    "make": {
+      "value": "RENAULT",
+      "page": 2,
+      "evidence": "RENAULT KWID 1.0 RXT O",
+      "confidence": "high"
+    },
+    "model": {
+      "value": "KWID",
+      "page": 2,
+      "evidence": "RENAULT KWID 1.0 RXT O",
+      "confidence": "high"
+    },
+    "variant": {
+      "value": "1.0 RXT O",
+      "page": 2,
+      "evidence": "RENAULT KWID 1.0 RXT O",
+      "confidence": "high"
+    },
+    "fuel": {
+      "value": "petrol",
+      "page": 5,
+      "evidence": "Inferred from model RENAULT KWID 1.0 RXT O sold in petrol fuel only.",
+      "confidence": "medium"
+    },
+    "registrationNumber": {
+      "value": "UP16CS5830",
+      "page": 2,
+      "evidence": "UP16CS5830",
+      "confidence": "high"
+    },
+    "rtoLocation": {
+      "value": "Noida",
+      "page": 2,
+      "evidence": "UTTAR PRADESH - Noida",
+      "confidence": "high"
+    },
+    "rtoState": {
+      "value": "UTTAR PRADESH",
+      "page": 2,
+      "evidence": "UTTAR PRADESH - Noida",
+      "confidence": "high"
+    },
+    "cc": {
+      "value": 999,
+      "page": 2,
+      "evidence": "999",
+      "confidence": "high"
+    },
+    "manufactureYear": {
+      "value": 2020,
+      "page": 2,
+      "evidence": "OCT-2020",
+      "confidence": "high"
+    },
+    "registrationDate": {
+      "value": "2020-12-24",
+      "page": 5,
+      "evidence": "Date of Registration 24-Dec-2020",
+      "confidence": "high"
+    },
+    "policyStartDate": {
+      "value": "2025-12-23",
+      "page": 2,
+      "evidence": "From 00:00 Hrs on 23-Dec-2025 to Midnight of 22-Dec-2026",
+      "confidence": "high"
+    },
+    "policyEndDate": {
+      "value": "2026-12-22",
+      "page": 2,
+      "evidence": "From 00:00 Hrs on 23-Dec-2025 to Midnight of 22-Dec-2026",
+      "confidence": "high"
+    },
+    "previousPolicyEndDate": {
+      "value": "2025-12-22",
+      "page": 13,
+      "evidence": "Previous Policy Expiry 22-Dec-25",
+      "confidence": "high"
+    },
+    "ncbPercent": {
+      "value": 25,
+      "page": 2,
+      "evidence": "Deduct 25 % for NCB",
+      "confidence": "high"
+    },
+    "odPremium": {
+      "value": 4714,
+      "page": 2,
+      "evidence": "TOTAL OWN DAMAGE PREMIUM 4,714.00",
+      "confidence": "high"
+    },
+    "tpPremium": {
+      "value": 2519,
+      "page": 2,
+      "evidence": "TOTAL LIABILITY PREMIUM 2,519.00",
+      "confidence": "high"
+    },
+    "netPremium": {
+      "value": 7233,
+      "page": 2,
+      "evidence": "TOTAL PACKAGE PREMIUM (Sec I + II + III) 7,233.00",
+      "confidence": "high"
+    },
+    "totalPremium": {
+      "value": 8535,
+      "page": 2,
+      "evidence": "TOTAL PREMIUM PAYABLE (₹) 8,535.00",
+      "confidence": "high"
+    },
+    "addOns": {
+      "value": [
+        "Nil Depreciation Cover",
+        "Consumable Expenses",
+        "Engine Protector",
+        "Key Protect cover"
+      ],
+      "page": 5,
+      "evidence": "Selected add-on covers checked on page 5",
+      "confidence": "high"
+    },
+    "cpaCoverIncluded": {
+      "value": true,
+      "page": 2,
+      "evidence": "Compulsory PA cover to Owner Driver 375.00",
+      "confidence": "high"
+    },
+    "conflicts": []
+  }
+}
