@@ -1,0 +1,8 @@
+node_modules
+.next
+.env
+.env.local
+_starter
+*.tsbuildinfo
+next-env.d.ts
+.extract-cache
