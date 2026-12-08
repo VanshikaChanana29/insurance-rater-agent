@@ -9,10 +9,16 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en">
       <body>
         <header className="top">
-          <Link href="/" className="brand">Insurance Rater Agent</Link>
-          <span className="sub">Reads a motor policy, finds the OD/TP brokerage rate in the supplied grids, and shows every step it took.</span>
+          <div className="top-in">
+            <Link href="/" className="brand"><span className="logo">%</span>Insurance Rater Agent</Link>
+            <span className="sub">Explainable OD / TP brokerage lookup for Indian private-car policies</span>
+          </div>
         </header>
         <main>{children}</main>
+        <footer className="foot">
+          Policy facts are read by an LLM with page-level evidence. Commission rates are looked up by deterministic code in the supplied insurer grids, and every step is cited.
+          Uploaded PDFs and analyses are stored in Supabase (Postgres + Storage), so they persist across refreshes, restarts and redeploys.
+        </footer>
       </body>
     </html>
   );
