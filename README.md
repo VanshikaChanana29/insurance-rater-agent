@@ -2,7 +2,7 @@
 
 An explainable agent that reads an Indian private-car motor policy PDF, finds the broker commission (brokerage) rate for the **OD** and **TP** components in the supplied insurer grids, and shows how it got there, step by step, with a citation for each step.
 
-- **Hosted app:** `<HOSTED_URL>`. No login is needed. On the free tier, the first request after idle can take about a minute.
+- **Hosted app:** https://insurance-rater-agent-v6fh.onrender.com. No login is needed. On the free tier, the first request after idle can take about a minute.
 - **Decision traces for the four sample policies:** [`outputs/`](outputs/)
 
 | Sample policy | Status | OD | TP | Key path |
